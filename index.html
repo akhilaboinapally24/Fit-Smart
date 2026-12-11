@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fit Smart | Fitness Tracker</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#">FIT<span>SMART</span></a><span>Move better. Feel stronger.</span></header>
+  <main class="container">
+    <section class="hero"><div><p class="eyebrow">YOUR FITNESS, YOUR PACE</p><h1>Build habits.<br><span>Track progress.</span></h1><p>Book your gym time, connect with trainers and keep your workouts in one place.</p></div><div class="hero-stat"><strong>01</strong><span>Small steps<br>every day</span></div></section>
+    <section class="grid">
+      <article class="panel"><h2>Book a gym slot</h2><form id="bookingForm">
+        <label>Your name<input name="memberName" required placeholder="Full name"></label>
+        <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>Date<input name="date" type="date" required></label>
+        <label>Time slot<select name="timeSlot"><option>6:00 AM</option><option>7:00 AM</option><option>6:00 PM</option><option>7:00 PM</option></select></label>
+        <label>Activity<select name="activity"><option>Gym</option><option>Yoga</option><option>Cardio</option><option>Strength</option></select></label>
+        <button>Reserve slot</button></form><p id="bookingMessage" class="message"></p></article>
+      <article class="panel"><h2>Log a workout</h2><form id="workoutForm">
+        <label>Your name<input name="memberName" required placeholder="Full name"></label>
+        <label>Exercise<input name="exercise" required placeholder="e.g. 20 min treadmill"></label>
+        <label>Duration (minutes)<input name="durationMinutes" type="number" min="1" required></label>
+        <label>Calories burned<input name="calories" type="number" min="0" value="0"></label>
+        <label>Notes<input name="notes" placeholder="Optional notes"></label>
+        <button>Save workout</button></form><p id="workoutMessage" class="message"></p></article>
+    </section>
+    <section class="panel"><div class="section-head"><h2>Trainer consultation</h2><span>Meet your support team</span></div><div id="trainers" class="trainer-list">Loading trainers…</div></section>
+    <section class="panel"><div class="section-head"><h2>Recent activity</h2><button class="secondary" id="refresh">Refresh</button></div><div class="grid activity-grid"><div><h3>Gym bookings</h3><ul id="bookings"></ul></div><div><h3>Workout log</h3><ul id="workouts"></ul></div></div></section>
+  </main><footer>Fit Smart · A fitness tracking project</footer><script src="app.js"></script>
+</body></html>
